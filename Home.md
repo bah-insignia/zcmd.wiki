@@ -3,7 +3,7 @@ The ZCMD framework is a collection of bash and python utilities and configuratio
 The framework is intended to be appropriate for use in DEV, STAGE, and PROD environments.
 
 ## Why One Framework for All Environments?
-Why learn a different framework for multiple environments instead of mastering one framework that works in them all?
+Why learn a different framework for each of multiple environments instead of mastering one framework that works in them all?  ZCMD is intended to be a simple framework that can be refined and improved for use in any environment by developers and continuous integration systems.
 
 ## Is ZCMD a Simplifying Layer on Docker?
 Yes and more.
