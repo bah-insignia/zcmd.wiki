@@ -4,8 +4,8 @@ $HOME/zcmd
 # Where to Install Stack Context Folders
 Create a folder called "docker-repos" in your $HOME folder and place the individual stacks there.  Here is an example with two separate zcmd stack context folders.
  
-# $HOME/docker-repos/zcmd-demo-stack
-# $HOME/docker-repos/zcmd-admin-docker
+* $HOME/docker-repos/zcmd-demo-stack
+* $HOME/docker-repos/zcmd-admin-docker
 
 ## How to Structure Stack Context Folders
 The ZCMD framework does not require any particular folder structure here.  However, these are recommended best practices:
