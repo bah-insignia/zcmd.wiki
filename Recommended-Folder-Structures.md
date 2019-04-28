@@ -14,7 +14,7 @@ The ZCMD framework does not require any particular folder structure here.  Howev
 | ---- | ----------- |
 | /    | Place a README.md here to describe your ZCMD Stack of containers |
 | /stack | This is where you define your stack.  At minimum, place the stack.env and docker-compose.yml here. |
-| /runtime | If you have runtime files bound to the host in your docker-compose.yml, consider placing them into subdirectories under this path. |
+| /runtime-shared-files | If you have runtime files bound to the host in your docker-compose.yml, consider placing them into subdirectories under this path. |
 
 Benefits of following the above conventions include smarter output options when using the cdutil utility.
 
