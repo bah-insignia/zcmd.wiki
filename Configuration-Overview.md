@@ -17,7 +17,7 @@ You should plan on filling in the following two configuration files after clonin
 
 | Path | Description |
 | ---- | ----------- |
-| $HOME/zcmd/custom-profile.env | User specific configuration settings. |
-| $HOME/zcmd/team-profile.env | Team shared configuration settings. |
+| $HOME/zcmd/custom-profile.env | User specific configuration settings.  This file is required.  For more information, see the custom-profile-template.env file. |
+| $HOME/zcmd/team-profile.env | Team shared configuration settings.  This file is optional.  For more information, see the team-profile-template.env file. |
 
 
