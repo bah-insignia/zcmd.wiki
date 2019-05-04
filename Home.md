@@ -8,3 +8,6 @@ Why learn a different framework for each of multiple environments instead of mas
 ## Is ZCMD a Simplifying Layer on Docker?
 Yes and more.
 
+## Is ZCMD Enterprise Friendly?
+Yes.  The framework supports sharing common configuration settings via team-profile.env.  Everyone on a team can share a copy of that file so that they pull and push artifacts from the same private repositories.
+
