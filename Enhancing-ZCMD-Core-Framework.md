@@ -1,7 +1,7 @@
 There are several ways to customize, extend, or enhance the ZCMD framework.
 
 # Enhancing the Core Framework
-Since zcmd expects that the ZCMD_HOME/devutils folder is in your path, anything you type the console has the potential of invoking a helper utility in that folder.  This is the premise of how the cdutil.sh feature works and also the reason typing zcmd at the console invokes the core framework.
+Since zcmd expects that the ZCMD_HOME/devutils folder is in your path, anything you type into the console has the potential of invoking a helper utility in that folder.  This is the premise of how the cdutil.sh feature works and also the reason typing zcmd at the console invokes the core framework.
 
 ## Adding New Utilities
 Simply add your new command as an executable script into the ZCMD_HOME/devutils folder.  You will find there are already some helper utilities there with "git-" name prefixes and "s3" name prefixes.
