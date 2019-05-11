@@ -11,4 +11,4 @@ Fundamentally, zcmd looks for a script with a name matching whatever the first a
 
 ![Core Folders](https://github.com/bah-insignia/zcmd-docs/blob/master/category/core/images/folders.png)
 
-If you invoked zcmd from a machine folder, it will look for a matching name in the **zcmd_helpers/machine** folder.  If you invoked it from a stack folder, it will look for a matching name in the **zcmd_helpers/stack** folder.  If it fails to find a match in the appropriate context folder or your are not invoking it from either context, it tries to find a match in the **zcmd_helpers/global** folder.
+If you invoked zcmd from a machine folder, it will look for a matching name in the **zcmd_helpers/machine** folder.  If you invoked it from a stack folder, it will look for a matching name in the **zcmd_helpers/stack** folder.  If it fails to find a match in the appropriate context folder or you are not invoking it from either context, it tries to find a match in the **zcmd_helpers/global** folder.
