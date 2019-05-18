@@ -2,7 +2,7 @@ The stack context folder always has an environment file named "stack.env".  Valu
 
 |Variable|Required|Description|
 |--------|--------|-----------|
-|PROJECT_NAME|Yes|The name of this stack.  Generally the same name as the folder.|
+|PROJECT_NAME|Yes|The working name of the project that this stack represents.|
 |PREREQUISITE_STACK_PATHS|No|String of paths to other stack context folders which this stack requires to also have running.  The zcmd process will automatically start those stacks if they are not already running.|
 |PUSH_VARS|No|See the section below that explains pushing values from stack.env into your docker-compose.yml file.|
 
