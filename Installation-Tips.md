@@ -2,7 +2,7 @@ The zcmd framework has been extensively tested and used on Linux and OSX operati
 
 ## OSX Environment Configuration Tips
 Congratulations!  You are in a very friendly environment for Docker and its helper frameworks!
-1. Install latest Docker for Mac 
+1. Install latest Docker Desktop for Mac 
 1. Consider installing homebrew for other command line utilities
 1. Use git clone to install zcmd folder at $HOME
 1. Update your .profile/.bashrc as described in the main README of zcmd
@@ -13,6 +13,8 @@ One observed quirk: File ownership restrictions set at the host OSX level are no
 ## Linux Environment Configuration Tips
 Congratulations!  You are in the friendliest environment for Docker and its helper frameworks!
 1. Install Docker from the command line (e.g., sudo apt-get commands)
+   * https://docs.docker.com/install/linux/docker-ce/ubuntu/
+   * https://docs.docker.com/compose/install/
 1. Use git clone to install zcmd folder at $HOME
 1. Update your .profile as described in the main README of zcmd
 1. You can use all the zcmd options from the console, no sweat.
@@ -21,7 +23,7 @@ No quirks.  Enjoy.
 
 ## Windows Environment Configuration Tips
 Are you wearing a helmet?  You should wear a helmet.
-1. Install latest Docker for Windows
+1. Install latest Docker Desktop for Windows
 1. Install one or both of the following:
   * Windows Linux Subsystem (available for Windows10 pro as free feature)
   * Install git bash console along with git (https://git-scm.com/downloads)
