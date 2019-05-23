@@ -30,5 +30,7 @@ Are you wearing a helmet?  You should wear a helmet.
 3. At 'linux' console $HOME, Update your .profile/.bashrc as described in the main README of zcmd
 3. AND You can use all the zcmd options from one or both consoles IF you follow tricks desribed at https://nickjanetakis.com/blog/setting-up-docker-for-windows-and-wsl-to-work-flawlessly
 
+Also, if using Windows with WSL, be very careful WHERE you place your files.  Warning is explained at https://devblogs.microsoft.com/commandline/do-not-change-linux-files-using-windows-apps-and-tools/
+
 Good luck!  (Might get smoother with next release of Windows Linux Subsystem later in 2019.)
 
