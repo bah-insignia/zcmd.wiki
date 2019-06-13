@@ -1,4 +1,4 @@
-![ZCMD Logo](https://github.com/bah-insignia/zcmd-docs/blob/master/category/core/images/zcmd-logo-300x127.png)
+![ZCMD Logo](https://github.com/bah-insignia/zcmd-docs/blob/master/category/core/images/logos/logo136-small.png)
 
 The ZCMD framework is a collection of bash and python utilities and configuration conventions that facilitate the operation and management of docker containers and collections of containers ("zcmd stacks").
 
