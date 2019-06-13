@@ -1,2 +1,1 @@
-***
-ZCMD Docker Orchestration Framework
+--- ZCMD Docker Orchestration Framework ---
