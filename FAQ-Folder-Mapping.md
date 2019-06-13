@@ -1,6 +1,6 @@
 ##  Why Map Folders of a Container to the Host File System?
 
-You never have to map folders inside a container to a file system outside the container.  However, when you do map to the host your files will *persist* after you shut down that container and destroy it.  So, if you want to keep file content beyond the life of a Docker container, you should consider mapping the file/folders to the file system of the host it runs on.
+You never have to map folders inside a container to a file system outside the container.  However, if you want to keep file content beyond the life of a Docker container, you should consider mapping the file/folders to the file system of the host it runs on.
 
 ##  Why Map Folders to a Bind Mount instead of a Named Volume?
 
