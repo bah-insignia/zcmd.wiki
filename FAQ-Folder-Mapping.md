@@ -4,7 +4,7 @@ You never have to map folders inside a container to a file system outside the co
 
 ##  Why Map Folders to a Bind Mount instead of a Named Volume?
 
-Named values in Docker are terrific.  However, on Mac and Windows hosts they are *really difficult to access using conventional file system navigation tools*.
+Named volumes in Docker are terrific.  However, on Mac and Windows hosts they are *really difficult to access using conventional file system navigation tools*.
 
 ## My Bind Mount fails with a flood of error messages including something about "permission" issues
 
