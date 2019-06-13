@@ -21,4 +21,4 @@ You should plan on filling in the following two configuration files after clonin
 | $HOME/zcmd/team-profile.env | Team shared configuration settings.  This file is optional.  For more information, see the team-profile-template.env file. |
 
 
-[OS Specific Installation Tips >](OS-Specific-Installation-Tips)
+[< Previous](Home)   [OS Specific Installation Tips >](OS-Specific-Installation-Tips)
