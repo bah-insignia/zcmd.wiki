@@ -4,7 +4,7 @@ The ZCMD framework is intended to be installed into the home folder (e.g., $HOME
 Update your ".bashrc" file, or ".profile" and log back in.
 
 ```
-ZCMD_HOME="$HOME/zcmd"
+export ZCMD_HOME="$HOME/zcmd"
 PATH="$PATH:$ZCMD_HOME/devutils"
 alias cdutil=". ${ZCMD_HOME}/devutils/cdutil.sh"
 
