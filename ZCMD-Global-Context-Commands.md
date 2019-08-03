@@ -19,3 +19,7 @@ These are **zcmd** commands that can be executed from any folder.
 * zcmd show-all-staged
 * zcmd show-image-tags
 
+## Complete Listing of Commands
+You can see all the available commands and command aliases by typing this command anywhere ...
+
+  zcmd --help
