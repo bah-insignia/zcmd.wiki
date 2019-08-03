@@ -20,3 +20,8 @@ These are **zcmd** commands that can be executed from any stack context folder.
 * zcmd up
 * zcmd webutil-import-db
 
+## Complete Listing of Commands
+You can see all the available commands and command aliases by typing this command anywhere ...
+
+* zcmd --help
+
