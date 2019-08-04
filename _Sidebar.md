@@ -26,6 +26,7 @@
 * [ZCMD Stack Context Commands](ZCMD-Stack-Context-Commands)
 
 ## Other Topics
+* [CDUTIL Navigation Helper](CDUTIL-Navigation-Helper)
 * [AWS S3 Integration](AWS-S3-Integration)
 * [Enhancing ZCMD Core Framework](Enhancing-ZCMD-Core-Framework)
 
