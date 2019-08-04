@@ -12,3 +12,15 @@ Fundamentally, zcmd looks for a script with a name matching whatever the first a
 ![Core Folders](https://github.com/bah-insignia/zcmd-docs/blob/master/category/core/images/folders.png)
 
 If you invoked zcmd from a machine folder, it will look for a matching name in the **zcmd_helpers/machine** folder.  If you invoked it from a stack folder, it will look for a matching name in the **zcmd_helpers/stack** folder.  If it fails to find a match in the appropriate context folder or you are not invoking it from either context, it tries to find a match in the **zcmd_helpers/global** folder.
+
+## What are Command Aliases?
+Command aliases let you run a command along with preset argument values simply by running the command alias command.  For example, __ctxr__ is a command alias for the global __container-terminal__ command called along with the arguments __x__ and __root__.  Command aliases are simply files stored in the appropriate __.command-alias__ folder.  You will find the __ctxr__ command alias in the following path ...
+
+* ~/zcmd/devutils/zcmd_helpers/global/.command-alias/ctxr
+
+If you view its contents, you find it simply contains what you would have typed in the terminal yourself after the prefix zcmd ...
+
+> container-terminal x root
+
+There is a .command-alias folder for global, stack, and machine contexts.
+ 
