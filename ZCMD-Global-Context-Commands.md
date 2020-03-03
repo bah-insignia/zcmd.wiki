@@ -14,8 +14,8 @@ These are **zcmd** commands that can be executed from any folder.
 `zcmd kill-all-containers -f`
 * zcmd kill-container
 * zcmd psa
-* zcmd reclaim-space
--_Mitigates a problem that plagues Docker for Mac where the host disk image grows until it take up all available space. A combination of a bug in Docker for Mac and Docker's innate conservative garbage collection.
+* zcmd reclaim-space<br />_
+-_Mitigates a problem that plagues Docker for Mac where the host disk image grows until it take up all available space. A combination of a bug in Docker for Mac and Docker's innate conservative garbage collection. After running this command, you'll have an exited container that needs to be cleaned up with "docker container prune".
 * zcmd run-image
 * zcmd show-all-images
 * zcmd show-all-staged
