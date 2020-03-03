@@ -14,6 +14,7 @@ These are **zcmd** commands that can be executed from any folder.
 `zcmd kill-all-containers -f`
 * zcmd kill-container
 * zcmd psa
+* zcmd reclaim-space
 * zcmd run-image
 * zcmd show-all-images
 * zcmd show-all-staged
