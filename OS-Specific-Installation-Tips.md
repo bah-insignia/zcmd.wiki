@@ -32,7 +32,7 @@ Are you wearing a helmet?  You should wear a helmet.
 
 Also, if using Windows with WSL older than v1801, be very careful WHERE you place your files.  Warning is explained at https://devblogs.microsoft.com/commandline/do-not-change-linux-files-using-windows-apps-and-tools/
 
-Use the `zc-wslfixer.sh' helper script before launching your stacks. That script ensures the docker-compose filesystem can map to the actual Windows filesystem. Also ensure that you have enabled file sharing in your Docker for Windows settings.
+Use the `zc-wslfixer.sh` helper script before launching your stacks. That script ensures the docker-compose filesystem can map to the actual Windows filesystem. Also ensure that you have enabled file sharing in your Docker for Windows settings.
 
 Good luck!  (Might get smoother with next release of Windows Linux Subsystem later in 2020.)
 
