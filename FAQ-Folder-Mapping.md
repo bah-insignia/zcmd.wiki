@@ -14,3 +14,10 @@ This is more likely to happen on a Windows or Linux host than it is on a Mac OSX
 
 * Try setting all the permissions to 777 (e.g., sudo chmod 777 *)
 * Find or create user accounts in the HOST and the CONTAINER that share the same UID.  Set the folder/files to be owned by the account that has the same UID in BOTH the host and the container.
+
+**Steps Specifically for Windows 10 WSL**
+
+1. Install your stacks into subdirectories of your Windows home folder. Generally this will be at `C:/Users/YOURNAME` in the Windows filesystem and at `/mnt/c/Users/YOURNAME` from the Ubuntu terminal.
+1. Enable filesharing to your windows home folder (`C:/Users/YOURNAME`) in Docker Desktop for Windows Settings section.
+1. Before starting your stack, run the `zc-wslfixer.sh` script. This mounts your home folder to `/c` so that docker-compose can properly bind to files in the filesystem.
+1. Start up your stacks as you normally would, the binds should work for anything properly permissioned under your Windows home folder.
