@@ -13,7 +13,7 @@ Yes and more.
 ## Is ZCMD Enterprise Friendly?
 Yes.  The framework supports sharing common configuration settings via team-profile.env.  Everyone on a team can share a copy of that file so that they pull and push artifacts from the same private repositories.
 
-## Does ZCMD Make my Docker files Non-Standard
+## Does ZCMD Make my Docker files Non-Standard?
 No.  ZCMD does not require you to replace normal Dockerfile or docker-compose.yml files; in fact it offers no replacement.  You continue to create normal Dockerfile and docker-compose.yml files and simply interact with them using normal docker and docker-compose commands or ZCMD helpers as you please.
 
 [Next Page >](Configuration-Overview)
