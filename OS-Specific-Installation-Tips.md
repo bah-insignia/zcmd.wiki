@@ -25,12 +25,14 @@ No quirks.  Enjoy.
 Are you wearing a helmet?  You should wear a helmet.
 1. Install latest Docker Desktop for Windows
 1. Install one or both of the following:
-  * Windows Linux Subsystem (available for Windows10 pro as free feature)
-  * Install git bash console along with git (https://git-scm.com/downloads)
+  * Windows Linux Subsystem (available for Windows10 pro as free feature) *BEST OPTION*
+  * Install git bash console along with git (https://git-scm.com/downloads) *NOT IDEAL*
 3. At 'linux' console $HOME, Update your .profile/.bashrc as described in the main README of zcmd
 3. AND You can use all the zcmd options from one or both consoles IF you follow tricks desribed at https://nickjanetakis.com/blog/setting-up-docker-for-windows-and-wsl-to-work-flawlessly
 
-Also, if using Windows with WSL, be very careful WHERE you place your files.  Warning is explained at https://devblogs.microsoft.com/commandline/do-not-change-linux-files-using-windows-apps-and-tools/
+Also, if using Windows with WSL older than v1801, be very careful WHERE you place your files.  Warning is explained at https://devblogs.microsoft.com/commandline/do-not-change-linux-files-using-windows-apps-and-tools/
 
-Good luck!  (Might get smoother with next release of Windows Linux Subsystem later in 2019.)
+Use the `zc-wslfixer.sh' helper script before launching your stacks. That script ensures the docker-compose filesystem can map to the actual Windows filesystem. Also ensure that you have enabled file sharing in your Docker for Windows settings.
+
+Good luck!  (Might get smoother with next release of Windows Linux Subsystem later in 2020.)
 
